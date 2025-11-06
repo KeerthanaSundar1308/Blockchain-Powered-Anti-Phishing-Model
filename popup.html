@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Phishing Detector</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+    body {
+      font-family: "Poppins", sans-serif;
+      width: 320px;
+      height: 240px;
+      padding: 15px;
+      margin: 0;
+      background: linear-gradient(145deg, #1b2735, #090a0f);
+      color: #ffffff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .container {
+      width: 100%;
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 15px;
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+      padding: 20px;
+      text-align: center;
+    }
+
+    h3 {
+      font-size: 1.3em;
+      color: #00b7ff;
+      margin-bottom: 8px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
+    }
+
+    button {
+      background: #00b7ff;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      padding: 10px 16px;
+      margin-top: 12px;
+      font-size: 0.95em;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.2s ease-in-out;
+      box-shadow: 0 4px 10px rgba(0, 183, 255, 0.3);
+    }
+
+    button:hover {
+      background: #009ad1;
+      transform: translateY(-2px);
+    }
+
+    #result {
+      margin-top: 15px;
+      font-weight: bold;
+      font-size: 1.1em;
+      color: #e5e5e5;
+      background: rgba(255, 255, 255, 0.08);
+      padding: 10px;
+      border-radius: 10px;
+      min-height: 28px;
+      transition: 0.3s ease;
+    }
+
+    /* ✅ Optional styling for result colors */
+    .legit {
+      color: #00d97e;
+      text-shadow: 0 0 8px rgba(0, 217, 126, 0.4);
+    }
+
+    .phish {
+      color: #ff4747;
+      text-shadow: 0 0 8px rgba(255, 71, 71, 0.4);
+    }
+
+    .footer {
+      margin-top: 10px;
+      font-size: 0.75em;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h3>Phishing URL Detector</h3>
+    <button id="checkBtn">Check Current Page</button>
+    <div id="result">Waiting for URL...</div>
+    <div class="footer">Community Verified | v1.0</div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
+
+
+
+
+

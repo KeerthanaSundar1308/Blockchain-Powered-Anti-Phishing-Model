@@ -1,0 +1,8 @@
+flask
+numpy
+beautifulsoup4
+requests
+python-whois
+xgboost
+requests
+beautifulsoup4
